@@ -1,6 +1,6 @@
 # Droppy
 
-最新バージョン: ver1.1
+最新バージョン: ver1.2
 
 ## 概要
 
@@ -75,12 +75,21 @@ pip3 install cx_Freeze
 * The Fantasic Taste (Lv.4 / Lv.7)
   * sampleとしてリポジトリに含まれています
   * [SoundCloud](https://soundcloud.com/na-trium144281996/the-fantasic-taste)
+* レトロチックタイムループ (Lv.4 / Lv.9)
+  * ver1.2で追加
+  * [SoundCloud](https://soundcloud.com/na-trium144281996/retro-tic-time-loop)
+* Rising Morning <リズミカル☆ライズ> (Lv.3 / Lv.7)
+  * ver1.2で追加
+  * [SoundCloud](https://soundcloud.com/na-trium144281996/rising-morning)
 * Regain-2-Root <リズミカル☆チェリー> (Lv.2 / Lv.8)
   * ver1.1で追加
   * [SoundCloud](https://soundcloud.com/na-trium144281996/regain-2-root-2)
 * CodeName Dmy (Lv.5 / Lv.9)
   * ver1.1で追加
   * [SoundCloud](https://soundcloud.com/na-trium144281996/codename-dmy)
+* チャレンジャー02 (Lv.5 / Lv.10)
+  * ver1.2で追加
+  * [SoundCloud](https://soundcloud.com/na-trium144281996/challenger02)
 
 ### 曲の追加、編集
 
